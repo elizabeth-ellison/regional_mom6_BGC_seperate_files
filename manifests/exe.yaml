@@ -1,0 +1,8 @@
+format: yamanifest
+version: 1.0
+---
+work/access-om3-MOM6:
+  fullpath: /g/data/x77/ahg157/spack/1.1/release/linux-x86_64_v4/access3-2025.08.000-aiixxk72ciymuvqutkrdezkewbse77nm/bin/access-om3-MOM6
+  hashes:
+    binhash: 8c600799a0b290fbe913fb4e39b55d66
+    md5: 81d5f3e467129b6850193f41cb9fa8d4
